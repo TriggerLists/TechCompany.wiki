@@ -1,5 +1,3 @@
-# Before Scheduling a Meeting
-
 * Write down what the outcome of the meeting will enable/solve
 * Decide if the purpose of the meeting is for communication, decisions, or problem solving
 * Ask is this meeting is the most efficient or effective way to accomplish the outcome
