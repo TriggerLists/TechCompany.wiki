@@ -1,6 +1,6 @@
 * Write down what the outcome of the meeting will enable/solve
 * Decide if the purpose of the meeting is for communication, decisions, or problem solving
-* Ask is this meeting is the most efficient or effective way to accomplish the outcome
+* Ask yourself if this meeting is the most efficient or effective way to accomplish the outcome
 * Make list of essential attendees (we'd postpone if they can't make it)
 * Make list of optional attendees 
 * Determine what the necessary content will be
