@@ -1,5 +1,5 @@
-* Write down what the outcome of the meeting will enable/solve
-* Decide if the purpose of the meeting is for communication, decisions, or problem solving
+* Write down what the ideal outcome of the meeting is. What will it enable/solve.
+* Decide if the purpose of the meeting is for communication/informational, decisions/feedback, problem solving / brainstorming, relationship building
 * Ask yourself if this meeting is the most efficient or effective way to accomplish the outcome
 * Make list of essential attendees (we'd postpone if they can't make it)
 * Make list of optional attendees 
