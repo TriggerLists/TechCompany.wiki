@@ -13,7 +13,7 @@
 
 Examples of meeting descriptions:
 
-> The purpose of this brainstorming meeting is for Jeremy and Jake to learn how we can do an even better job of helping a product team to up to speed.
+> The purpose of this brainstorming meeting is for Jeremy and Jake to learn how we can do an even better job of helping a product team get up to speed.
 
 > The purpose of this problem solving meeting is to create recommendations for the Enchantments Team on how to eliminate some of the friction in the UI of promotions and how to solve the problems the current noise reduction rules have created. 
 
